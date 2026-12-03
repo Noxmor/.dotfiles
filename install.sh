@@ -13,6 +13,7 @@ PKGS=(
     discord
     fastfetch
     ffmpeg
+    ffmpegthumbs
     fish
     fisher
     fzf
