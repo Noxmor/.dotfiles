@@ -1,0 +1,8 @@
+#!/usr/bin/env bash
+
+# Copyright (c) 2026 Noxmor
+
+set -e
+
+commit-check --branch
+commit-check --author-name --author-email
