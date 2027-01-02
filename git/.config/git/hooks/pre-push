@@ -4,4 +4,4 @@
 
 set -e
 
-commit-check --branch
+commit-check --branch </dev/null
