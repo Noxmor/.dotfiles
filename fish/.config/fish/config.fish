@@ -32,6 +32,8 @@ function fish_prompt
     end
 end
 
+fish_add_path $HOME/.local/bin
+
 # devkitPro
 if test -d /opt/devkitpro
     set -gx DEVKITPRO /opt/devkitpro
